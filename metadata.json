@@ -1,0 +1,6 @@
+{
+  "name": "SkillPath — Your Professional Learning Hub",
+  "description": "Plataforma completa de estudos, cursos, trilhas de aprendizagem, certificações profissionais, portfólio e orientação de carreira com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
