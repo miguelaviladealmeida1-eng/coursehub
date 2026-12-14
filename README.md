@@ -15,7 +15,7 @@ O SkillPath é uma plataforma inteligente de gestão e acompanhamento de desenvo
 
 🛠️ Tecnologias Utilizadas
 
-• Frontend: React / TypeScript / Tailwind CSS (ajuste conforme os arquivos gerados no seu projeto)
+• Frontend: React / TypeScript / Tailwind CSS 
 • Inteligência Artificial: Google Gemini API
 • Ambiente de Prototipação: Google AI Studio
 
