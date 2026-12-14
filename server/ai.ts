@@ -1,4 +1,4 @@
-import { GoogleGenAI, Type } from '@google/genai';
+import { GoogleGenAI, ThinkingLevel, Type } from '@google/genai';
 
 function getGeminiClient(): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY;
@@ -81,6 +81,7 @@ export async function chatWithSkillPathAI(input: AiChatInput): Promise<string> {
     contents: prompt,
     config: {
       systemInstruction,
+      thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
     },
   });
 
@@ -119,6 +120,7 @@ export async function generateCustomTrackWithAI(params: {
     config: {
       systemInstruction:
         'Você é um arquiteto curricular da plataforma SkillPath. Retorne estritamente JSON válido seguindo o schema.',
+      thinkingConfig: { thinkingLevel: ThinkingLevel.LOW },
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.OBJECT,
